@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de inscripcion</title>
+</head>
+<body>
+    <h1 align="center">Formulario de Inscripción</h1>
+
+    <form action="index.html" method="post">
+        
+        <table border = 1 width = 100% cellpadding = 10>
+          
+            <tr>
+                <td>Primer nombre:<br>
+                    <input type="text" size="25" name="nombre" required>
+                </td>
+                <td>Segundo nombre:<br>
+                    <input type="text" size="25" name="segundo_nombre">
+                </td>
+                <td>Primer apellido:<br>
+                    <input type="text" size="25" name="apellido" required>
+                </td>
+                <td>Segundo apellido:<br>
+                    <input type="text" size="25" name="segundo_apellido">
+                </td>
+            </tr>
+                <td>Edad en años:<br>
+                   <input type="number" size="25" name="edad" required>
+                </td>
+                <td>meses:<br>
+                    <input type="number" size="25" name="meses" required>
+                </td>
+                <td colspan="2">Fecha de nacimiento:<br>
+                    <input type="date" size="25" name="fecha_nacimiento" required>
+                </td>
+                <tr>
+                    <td colspan="2">Lugar de nacimiento: <br><br>
+                        País:
+                        <select name="pais_nacimiento" required>
+                            <option value="">Seleccione un país</option>
+                            <option value="colombia">Colombia</option>
+                            <option value="venezuela">Venezuela</option>
+                            <option value="peru">Perú</option>
+                            <option value="ecuador">Ecuador</option>
+                            <option value="bolivia">Bolivia</option>
+                        </select>  <br><br>
+                        Ciudad:
+                        <select name="ciudad_nacimiento" required>
+                            <option value="">Seleccione una ciudad</option>
+                            <option value="bogota">Bogotá</option>
+                            <option value="medellin">Medellín</option>
+                            <option value="cali">Cali</option>
+                            <option value="barranquilla">Barranquilla</option>
+                            <option value="cartagena">Cartagena</option>
+                        </select> <br><br>
+                        Departamento:
+                        <select name="departamento_nacimiento" required>
+                            <option value="">Seleccione un departamento</option>
+                            <option value="cundinamarca">Cundinamarca</option>
+                            <option value="antioquia">Antioquia</option>
+                            <option value="valle_del_cauca">Valle del Cauca</option>
+                            <option value="atlántico">Atlántico</option>
+                            <option value="bolivar">Bolívar</option>
+                        </select>
+                    </td>
+                    <td>Grado:<br>
+                        <select name="grado" required>
+                            <option value="">Seleccione un grado</option>
+                            <option value="primero">Primero</option>
+                            <option value="segundo">Segundo</option>
+                            <option value="tercero">Tercero</option>
+                            <option value="cuarto">Cuarto</option>
+                            <option value="quinto">Quinto</option>
+                            <option value="sexto">Sexto</option>
+                        </select>
+                    </td>
+                    <td>Sección:<br>
+                        <select name="seccion" required>
+                            <option value="">Seleccione una sección</option>
+                            <option value="A">A</option>
+                            <option value="B">B</option>
+                            <option value="C">C</option>
+                            <option value="D">D</option>
+                        </select>
+                    </td>
+                </tr>
+                <td colspan="4"> Domicilio:<br><br>
+                    Carrera:
+                    <input type="text" size="25" name="carrera" required> 
+                    Calle:
+                    <input type="text" size="25" name="calle" required>
+                    Barrio:
+                    <input type="text" size="25" name="barrio" required>
+                    Ciudad:
+                    <input type="text" size="25" name="ciudad" required>
+                    Observaciones:
+                    <input type="text" size="40" name="observaciones">
+                </td>
+            </tr>
+            tr>
+                <td colspan="2">Teléfono de contacto 1:<br><br>
+                    <input type="tel" size="50" name="telefono" required>
+                </td>
+                <td colspan="2">Teléfono de contacto 2:<br><br>
+                    <input type="tel" size="50" name="telefono2">
+                </td>
+            <tr>
+                <td colspan="4" align="center">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Limpiar">
+                    <input type="button" value="Volver" onclick="window.location.href='index.html'">
+                    <input type="button" value="Siguiente" onclick="window.location.href='informacion_familiar.html'">
+                </td>
+            </tr>

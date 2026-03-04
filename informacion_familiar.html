@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informacion Familiar</title>
+</head>
+
+<body>
+    <h1 align="center">Información Familiar</h1>
+
+    <form action="index.html" method="post">
+
+        <table border="5" width="100%">
+            <tr>
+                <th width="50%">Datos del padre<br><br></th>
+                <th width="50%">Datos de la madre<br><br></th>
+            </tr>
+
+            <tr>
+                <td>
+                    Primer nombre:
+                    <input type="text" size="50" name="primer_nombre_padre"><br><br>
+                    Segundo nombre:
+                    <input type="text" size="50" name="segundo_nombre_padre"><br><br>
+                    Primer apellido:
+                    <input type="text" size="50" name="apellido_padre"><br><br>
+                    Segundo apellido:
+                    <input type="text" size="50" name="segundo_apellido_padre"><br><br>
+                </td>
+                <td>
+                    °Primer nombre:
+                    <input type="text" size="50" name="primer_nombre_madre"><br><br>
+                    Segundo nombre:
+                    <input type="text" size="50" name="segundo_nombre_madre"><br><br>
+                    Primer apellido:
+                    <input type="text" size="50" name="apellido_madre"><br><br>
+                    Segundo apellido:
+                    <input type="text" size="50" name="segundo_apellido_madre"><br><br>
+                </td>
+            </tr>
+            <tr>
+                <td height="50">Fecha de nacimiento del padre:
+                    <input type="date" size="50" name="fecha_nacimiento_padre">
+                </td>
+                <td height="50">Fecha de nacimiento de la madre:
+                    <input type="date" size="50" name="fecha_nacimiento_madre">
+                </td>
+            </tr>
+            <tr>
+                <td height="50"> Domicilio:<br><br>
+                    Carrera:
+                    <input type="text" size="25" name="carrera" required><br><br> 
+                    Calle:
+                    <input type="text" size="25" name="calle" required><br><br>
+                    Barrio:
+                    <input type="text" size="25" name="barrio" required><br><br>
+                    Ciudad:
+                    <input type="text" size="25" name="ciudad" required><br><br>
+                </td>
+                <td height="50">Domicilio:<br><br>
+                    Carrera:
+                    <input type="text" size="25" name="carrera_madre" required><br><br> 
+                    Calle:
+                    <input type="text" size="25" name="calle_madre" required><br><br>
+                    Barrio:
+                    <input type="text" size="25" name="barrio_madre" required><br><br>
+                    Ciudad:
+                    <input type="text" size="25" name="ciudad_madre" required><br><br>
+                </td>
+            </tr>
+            <tr>
+                <td height="50">
+                    Teléfono:
+                    <input type="text" size="25" name="telefono_padre" required>
+                    Correo electrónico:
+                    <input type="email" size="25" name="correo_padre" required>
+                <td>
+                    Teléfono:
+                    <input type="text" size="25" name="telefono_madre" required>
+                    Correo electrónico:
+                    <input type="email" size="25" name="correo_madre" required>
+                </td>
+            </tr>
+            <tr>
+                <td height="50">
+                    Ocupación:
+                    <input type="text" size="50" name="ocupacion_padre" required>
+                </td>
+                <td>
+                    Ocupación:
+                    <input type="text" size="50" name="ocupacion_madre" required>
+                </td>
+            </tr>
+            <tr>
+                <td height="50"> 
+                    telefono de contacto 1:
+                    <input type="tel" size="50" name="telefono_contacto1" required>
+                </td>
+                <td>
+                    telefono de contacto 2:
+                    <input type="tel" size="50" name="telefono_contacto2">
+                </td>
+            </tr>
+            <tr>
+                <td height="50">
+                    situacion familiar:
+                    <select name="situacion_familiar" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="casados">Casado</option>
+                        <option value="separados">Separado</option>
+                        <option value="divorciados">Divorciado</option>
+                        <option value="viudos">Viud@</option>
+                        <option value="otros">Otro</option>
+                </td>
+                <td>
+                    situacion familiar:
+                    <select name="situacion_familiar_madre" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="casados">Casado</option>
+                        <option value="separados">Separado</option>
+                        <option value="divorciados">Divorciado</option>
+                        <option value="viudos">Viud@</option>
+                        <option value="otros">Otro</option>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="button" value="Siguiente" onclick="window.location.href='informacion_medica.html'">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Limpiar">
+                    <input type="button" value="Anterior" onclick="window.location.href='inscripcion.html'">    
+                </td>
+            </tr>
+
+        </table>
+</body>
+
+</html>

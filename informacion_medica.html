@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Información Médica</title>
+</head>
+<body>
+
+    <h2 align="center">Información Médica del niño o niña</h2>
+
+    <form>
+
+        <table border="1" width="100%" cellpadding="10">
+
+            <tr>
+                <td>
+                    Tipo de Sangre:
+                    <select name="tipo_sangre" required>
+                        <option value="">Seleccione un tipo de sangre</option>
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                    </select>
+                </td>
+                <td>
+                    Padece de asma:
+                    <input type ="radio" name="asma" value="si"> Sí
+                    <input type ="radio" name="asma" value="no"> No
+                </td>
+                <td>
+                    Padece de convulsiones:
+                    <input type ="radio" name="convulsiones" value="si"> Sí
+                    <input type ="radio" name="convulsiones" value="no"> No
+                </td>
+            </tr>
+
+            <tr>
+                <td height="50" colspan="3">
+                    Otros:
+                    <textarea rows="3" cols="200"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3">
+                    Cuenta con sus vacunas al día:
+                    <input type ="radio" name="vacunas" value="si"> Sí
+                    <input type ="radio" name="vacunas" value="no"> No
+                    &nbsp;&nbsp;
+                    (Presentar carnet)
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3">
+                    Alergias:
+                    <input type ="radio" name="alergias" value="si"> Sí
+                    <input type ="radio" name="alergias" value="no"> No
+                    &nbsp;&nbsp;
+                    Especifique:
+                    <textarea rows="2" cols="200"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3">
+                    Enfermedades Actuales:<br>
+                    <textarea rows="2" cols="200"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3">
+                    Toma medicamentos:
+                    <input type ="radio" name="medicamentos" value="si"> Sí
+                    <input type ="radio" name="medicamentos" value="no"> No
+                    &nbsp;&nbsp;
+                    Especifique:
+                    <textarea rows="2" cols="200"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3">
+                    Observaciones:<br>
+                    <textarea rows="4" cols="200"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="3" align="center">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Limpiar">
+                    <input type="button" value="Anterior" onclick="window.location.href='informacion_familiar.html'">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</body>
+</html>
